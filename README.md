@@ -45,7 +45,7 @@ Recent IT grad who likes building things end-to-end — full-stack apps, AI-powe
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-sahill.p171%40gmail.com-2b2b2b?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:sahill.p171@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2b2b2b?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/sahil-patil-683144245)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2b2b2b?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/sahil-patil-dev)
 [![GitHub](https://img.shields.io/badge/GitHub-Sahil77--afk-2b2b2b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sahil77-afk)
 
 </div>
